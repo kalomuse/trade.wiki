@@ -1,3 +1,4 @@
+
 技术栈：
 - PHP
 
@@ -22,3 +23,5 @@ location ~ ^/(log|product|widget|base|account|conf) {
     rewrite ^/(log|product|widget|base|account|conf)/(.*)$ /client/$1/$2 last;
 }   
 ```
+php-fpm或者php-cgi配置:
+进行相关进程数量限制
