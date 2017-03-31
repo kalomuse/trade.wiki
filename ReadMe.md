@@ -5,7 +5,7 @@
 
 - （可选）建立进程池，当子进程创建时记录创建时间和pid，crond定时搜索数据库，判定运行时间并清理闲置进程
 
-技术栈：
+## 技术栈：
 - PHP
 
 - Nginx
@@ -18,7 +18,7 @@
 
 - Bootstrap
 
-目录结构说明：
+## 目录结构说明：
 ![](https://github.com/kalomuse/trade/blob/master/dir.png)
 
 Nginx Rewrite:
@@ -29,5 +29,5 @@ location ~ ^/(log|product|widget|base|account|conf) {
     rewrite ^/(log|product|widget|base|account|conf)/(.*)$ /client/$1/$2 last;
 }   
 ```
-php-fpm或者php-cgi配置:
+## php-fpm或者php-cgi配置:
 - 进行相关进程数量限制
