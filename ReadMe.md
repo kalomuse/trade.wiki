@@ -21,7 +21,7 @@
 ## 目录结构说明：
 ![](https://github.com/kalomuse/trade/blob/master/dir.png)
 
-Nginx Rewrite:
+## Nginx Rewrite:
 ```html
 index   /client/user/index.php;
 location ~ ^/(log|product|widget|base|account|conf) {
