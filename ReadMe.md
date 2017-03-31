@@ -24,4 +24,4 @@ location ~ ^/(log|product|widget|base|account|conf) {
 }   
 ```
 php-fpm或者php-cgi配置:
-进行相关进程数量限制
+- 进行相关进程数量限制
