@@ -15,9 +15,10 @@
 ![](https://github.com/kalomuse/trade/blob/master/dir.png)
 
 Nginx Rewrite:
-
+```html
 index   /client/user/index.php;
 location ~ ^/(log|product|widget|base|account|conf) {
-        rewrite ^/(log|product|widget|base|account|conf)$ /client/$1/index.php last;
-        rewrite ^/(log|product|widget|base|account|conf)/(.*)$ /client/$1/$2 last;
-    }   
+    rewrite ^/(log|product|widget|base|account|conf)$ /client/$1/index.php last;
+    rewrite ^/(log|product|widget|base|account|conf)/(.*)$ /client/$1/$2 last;
+}   
+```
