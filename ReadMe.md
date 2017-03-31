@@ -10,7 +10,9 @@
 ## 技术栈：
 - PHP
 
-- Nginx
+- Nginx | Apache | IIS
+
+- Mysql
 
 - HTML5
 
